@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Read", "Edit", "Write", "Glob", "Grep",
+      "Bash(git:*)", "Bash(gh api:*)", "Bash(node:*)", "Bash(npm:*)", "Bash(npx:*)",
+      "Bash(python3:*)", "Bash(pip:*)", "Bash(ffmpeg:*)", "Bash(ffprobe:*)", "Bash(yt-dlp:*)",
+      "Bash(curl:*)", "Bash(ls:*)", "Bash(cat:*)", "Bash(head:*)", "Bash(tail:*)", "Bash(grep:*)", "Bash(find:*)",
+      "Bash(sed:*)", "Bash(cp:*)", "Bash(mv:*)", "Bash(mkdir:*)", "Bash(wc:*)", "Bash(du:*)", "Bash(sleep:*)",
+      "Bash(for:*)", "Bash(cd:*)", "Bash(echo:*)", "Bash(unzip:*)", "Bash(zip:*)", "Bash(sha256sum:*)",
+      "mcp__Claude_Code_Remote__read_documentation", "mcp__Claude_Code_Remote__send_later",
+      "mcp__Claude_Code_Remote__subscribe_pr_activity", "mcp__Claude_Code_Remote__list_repos",
+      "mcp__Claude_Code_Remote__get_session", "mcp__Claude_Code_Remote__list_triggers"
+    ]
+  }
+}
