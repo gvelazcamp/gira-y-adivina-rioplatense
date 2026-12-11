@@ -1,0 +1,14 @@
+PEDIDO PARA CHATGPT (pegar junto con las imágenes)
+
+Te paso logos de mi juego. Necesito versiones traducidas IDÉNTICAS en estilo, colores, tipografía, sombras y dibujos; solo cambia el texto. PNG con fondo TRANSPARENTE, mismo encuadre y proporción.
+
+1) impostor.png → solo RUSO: "САМОЗВАНЕЦ"
+2) 100-rioplatenses.png → INGLÉS: "100 LOCALS SAY" · RUSO: "100 ОТВЕТОВ"
+3) rueda-de-letras.png → INGLÉS: "LETTER WHEEL" · RUSO: "КОЛЕСО БУКВ"
+4) frases-en-giro.png → INGLÉS: "SPINNING PHRASES" · RUSO: "ФРАЗЫ"
+5) memoria-en-giro.png → INGLÉS: "SPINNING MEMORY" · RUSO: "ИГРА НА ПАМЯТЬ"
+6) pee-vs-poop-portada.png (pantalla de inicio, NO transparente, mismo tamaño): cambiar solo los textos
+   INGLÉS: "← Volver" → "← Back" · "Dificultad:" → "Difficulty:" · "Escondé tus cinco cacas y encontrá las de la compu. Si acertás, seguís jugando." → "Hide your five poops and find the computer's. If you hit, you keep playing." · "JUGAR" → "PLAY"
+   RUSO: "← Назад" · "Сложность:" · "Спрячь пять какашек и найди какашки компьютера. Попал — ходишь ещё раз." · "ИГРАТЬ"
+
+Nombres de salida: <nombre>-en.png y <nombre>-ru.png
