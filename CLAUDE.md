@@ -13,8 +13,6 @@ The game is deployed two ways from the same code:
 - **Web / PWA**: served as a static site via GitHub Pages at `https://gvelazcamp.github.io/gira-y-adivina-rioplatense/` (URL recorded in the `Repo` file). `manifest.json` makes it installable (`start_url: "./index.html"`, standalone, portrait, `lang: "es-UY"`).
 - **Android**: wrapped as a TWA (Trusted Web Activity) — `.well-known/assetlinks.json` declares the Android package `io.github.gvelazcamp.twa`. Because the TWA just loads the live web app, **most gameplay/content changes ship instantly to Android users on next launch with no new APK build.**
 
-A sibling standalone page, `mahjong-rioplatense.html`, is a separate self-contained mini-game (not part of the `index.html` SPA or its Extensiones lobby) that links back to the main game. See `mahjong-rioplatense.md` for its own design notes and working rules — they're specific to that file and don't apply to the rest of the repo.
-
 ## Commands
 
 There is no build, lint, or test step. To preview locally, serve the directory as static files, e.g.:
