@@ -54,6 +54,7 @@ Real-time sync uses **public MQTT brokers over WebSocket** (e.g. `wss://broker.e
 - `MultiBroker.conectar(alConectar, alFallar, asignar)` (en `duelo-extensiones.js`) se conecta **a la vez** a los 4 brokers públicos (emqx, hivemq, mosquitto, eclipse:443) **y** a Supabase Realtime (broadcast, mismo proyecto del Ranking). Escucha en todos; los duplicados (mismo texto en <1,5 s) se descartan. Desde el 22/12/2026 (v1518, aviso de cupo de Supabase Realtime) publica siempre en los 4 MQTT, pero en Supabase solo los primeros 25 s, si el celular no tiene MQTT, si otro de la sala no comparte ningún MQTT (aviso `event:"p"` cada 20 s) o si llegó por Supabase algo que no llegó por MQTT. Antes se probaba un broker por vez y, si uno fallaba para un solo celular, los dos quedaban en servidores distintos y no se encontraban.
 - `mqtt.js` está **guardado en el repo** (`lib/mqtt.min.js`, v5.10.1), no se depende de unpkg (cuando unpkg falló, todas las salas dieron error).
 - El mensaje de error muestra el estado de cada servidor y `GYA_VERSION_SALAS`: pedir esa captura al dueño antes de adivinar.
+- La Ruleta abierta desde «Juegos en la tele» (desde el 23/12/2026, v1531) ya no tiene conexión propia: corre en un iframe con `?puente=1` y sus mensajes viajan por el MultiBroker de la sala de la tele (`puenteMq()` en index.html, `juegoRuletaTV`/`pintarRuletaCel` en tele.js).
 - El juego principal (rueda host/guest, Sala TV) y Contra Reloj online siguen con su conexión propia (`conectar()` / la de `contra-reloj-rioplatense-online.js`).
 
 ### Shop (`Tienda`)
